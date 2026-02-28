@@ -1,0 +1,10 @@
+# cache / temporales
+.cache/
+*.cache
+*.log
+
+# backups de editores
+*~
+*.swp
+*.swo
+*.save
